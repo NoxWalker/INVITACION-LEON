@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baby Shower: León Alejandro</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Quicksand:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background-color: #f4f1e9;
+        }
+        .font-cinzel {
+            font-family: 'Cinzel Decorative', cursive;
+        }
+        
+        .main-card-background {
+            background-image: url('https://i.pinimg.com/originals/2b/90/29/2b90294ff6518d1e99adaebb0f7e4189.png');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            border: 1px solid #e4dcd0;
+        }
+
+        .text-verde-militar { 
+            color: #556B2F; 
+            text-shadow: 0 1px 3px rgba(255,255,255,0.6);
+        }
+        .text-cafe-claro { 
+            color: #A0522D; 
+            text-shadow: 0 1px 3px rgba(255,255,255,0.6);
+        }
+        .text-gris-legible {
+            color: #4a4a4a;
+            text-shadow: 0 1px 2px rgba(255,255,255,0.8);
+        }
+
+        .elegant-button {
+            transition: all 0.3s ease;
+        }
+        .elegant-button:hover {
+            transform: scale(1.05);
+        }
+        
+        #entry-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #f4f1e9;
+            z-index: 100;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 1rem;
+        }
+        .entry-content {
+            position: absolute;
+            transition: opacity 1s ease-in-out;
+            text-align: center;
+        }
+        .entry-content img {
+            max-height: 85vh;
+            max-width: 90vw;
+        }
+
+        #invitation-card-wrapper {
+            display: none;
+            animation: fadeIn 1.5s ease-out;
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-4">
+
+    <!-- Pantalla de Bienvenida -->
+    <div id="entry-screen">
+        <div id="initial-image-container" class="entry-content opacity-100">
+            <img src="https://images.pexels.com/photos/8749123/pexels-photo-8749123.jpeg" alt="Hojas decorativas" class="w-auto h-auto max-w-sm md:max-w-md rounded-lg shadow-lg">
+        </div>
+        <div id="button-container" class="entry-content opacity-0 flex flex-col items-center">
+            <img src="https://i.pinimg.com/736x/93/a0/31/93a0318720f670fb7c3fb1ff42a7fe85.jpg" alt="Bebé león" class="w-64 mb-6 rounded-full shadow-lg">
+            <button id="entry-button" class="bg-[#556B2F] text-white font-bold py-3 px-8 rounded-full text-lg shadow-lg mt-4">
+                Abrir Invitación
+            </button>
+        </div>
+    </div>
+
+    <!-- Contenedor Principal de la Invitación -->
+    <div id="invitation-card-wrapper" class="w-full max-w-md mx-auto">
+        <div class="main-card-background rounded-lg p-4 relative">
+            
+            <!-- Contenedor para las imágenes decorativas -->
+            <div class="absolute inset-0 z-0">
+                <img src="https://i.pinimg.com/originals/54/af/5b/54af5b2883c4085392a6b5e373c93004.png" alt="Decoración" class="absolute top-1 left-1/2 -translate-x-1/2 w-[20%] h-auto transform rotate-180">
+                <img src="https://i.pinimg.com/originals/45/64/ef/4564ef34abe1bd56f17482fcff45405d.png" alt="Decoración" class="absolute top-1/4 -translate-y-1/2 left-1 w-[18%] h-auto transform rotate-90">
+                <img src="https://i.pinimg.com/originals/2c/b3/45/2cb345543b79935ae27ea915e29a634e.png" alt="Decoración" class="absolute bottom-1/4 translate-y-1/2 left-1 w-[18%] h-auto transform rotate-90">
+                <img src="https://i.pinimg.com/originals/1a/26/6e/1a266e0d939f7bb55cc9c600a10009fc.png" alt="Decoración" class="absolute top-1/4 -translate-y-1/2 right-1 w-[18%] h-auto transform -rotate-90">
+                <img src="https://i.pinimg.com/originals/7e/7e/5c/7e7e5c71dc2d8a2733f696a67ef6c0a2.png" alt="Decoración" class="absolute bottom-1/4 translate-y-1/2 right-1 w-[18%] h-auto transform -rotate-90">
+                <img src="https://i.pinimg.com/originals/a8/75/f7/a875f76c0543bc76e94bd27385205e18.png" alt="Decoración" class="absolute bottom-1 left-1/2 -translate-x-1/2 w-[20%] h-auto">
+            </div>
+
+            <!-- Bloque de contenido central (SIN FONDO BLANCO) -->
+            <div class="relative z-10 m-8 p-6 text-center">
+                <h1 class="font-cinzel text-cafe-claro text-4xl md:text-5xl">
+                    León Alejandro
+                </h1>
+                <p class="text-lg mb-6 mt-2 text-verde-militar">
+                    Estás invitado a nuestro Baby Shower
+                </p>
+                <div id="countdown-container" class="my-6">
+                    <div id="countdown" class="flex justify-center space-x-4">
+                        <div><span id="days" class="text-4xl font-bold text-cafe-claro">00</span><p class="text-xs text-verde-militar">DÍAS</p></div>
+                        <div><span id="hours" class="text-4xl font-bold text-cafe-claro">00</span><p class="text-xs text-verde-militar">HORAS</p></div>
+                        <div><span id="minutes" class="text-4xl font-bold text-cafe-claro">00</span><p class="text-xs text-verde-militar">MINS</p></div>
+                        <div><span id="seconds" class="text-4xl font-bold text-cafe-claro">00</span><p class="text-xs text-verde-militar">SEGS</p></div>
+                    </div>
+                </div>
+                <div class="flex justify-center items-start space-x-6 mt-6">
+                    <div class="text-left w-1/2">
+                        <p class="font-bold text-verde-militar">Sábado</p>
+                        <p class="text-cafe-claro font-bold text-6xl leading-none">11</p>
+                        <p class="-mt-1 text-verde-militar">Octubre</p>
+                        <div class="mt-4">
+                            <p class="font-bold text-verde-militar">Con amor, sus papás:</p>
+                            <p class="text-cafe-claro text-lg">Sebastian & Yuselmi</p>
+                        </div>
+                    </div>
+                    <div class="w-px bg-gray-400 bg-opacity-30 h-40"></div>
+                    <div class="text-left w-1/2">
+                        <p class="font-bold text-verde-militar">Hora</p>
+                        <p class="text-cafe-claro text-2xl">02:00 PM</p>
+                        <div class="mt-4">
+                            <p class="font-bold text-verde-militar">Lugar</p>
+                            <p class="text-cafe-claro">Salón Camino Real</p>
+                            <p class="text-gris-legible text-sm">Moctezuma 220, Col. 10 de Mayo, Tantoyuca, Ver.</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="text-lg mt-8 text-cafe-claro font-bold">¡Te esperamos!</p>
+                <div class="flex justify-center gap-4 mt-6">
+                    <a href="https://www.google.com/maps?q=21.3613376617432,-98.2229995727539" target="_blank" class="elegant-button bg-[#a88d6c] text-white font-bold py-3 px-5 rounded-lg flex items-center justify-center space-x-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        <span>GPS</span>
+                    </a>
+                    <a href="https://wa.me/527711277412?text=¡Hola!%20Confirmo%20mi%20asistencia%20al%20baby%20shower%20de%20León%20Alejandro." target="_blank" class="elegant-button bg-[#556B2F] text-white font-bold py-3 px-5 rounded-lg flex items-center justify-center space-x-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                        <span>Confirmar</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <audio id="background-music" loop>
+        <!-- SONIDO ACTUALIZADO CON ENLACE DE GOOGLE DRIVE -->
+        <source src="https://drive.google.com/uc?export=download&id=1RJIhD0cgXDjWxFHZYpKowG2ERhQQO1lM" type="audio/mpeg">
+    </audio>
+
+    <script>
+        const entryButton = document.getElementById('entry-button');
+        const entryScreen = document.getElementById('entry-screen');
+        const invitationWrapper = document.getElementById('invitation-card-wrapper');
+        const backgroundMusic = document.getElementById('background-music');
+        const initialImageContainer = document.getElementById('initial-image-container');
+        const buttonContainer = document.getElementById('button-container');
+
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                initialImageContainer.style.opacity = '0';
+                setTimeout(() => {
+                    buttonContainer.style.opacity = '1';
+                }, 1000);
+            }, 2500);
+        });
+
+        entryButton.addEventListener('click', () => {
+            entryScreen.style.display = 'none';
+            invitationWrapper.style.display = 'block';
+            backgroundMusic.play().catch(error => {
+                console.log("La reproducción automática fue bloqueada por el navegador.", error);
+            });
+        });
+
+        const eventDate = new Date("October 11, 2025 14:00:00").getTime();
+        const daysEl = document.getElementById('days');
+        const hoursEl = document.getElementById('hours');
+        const minutesEl = document.getElementById('minutes');
+        const secondsEl = document.getElementById('seconds');
+
+        const countdownInterval = setInterval(() => {
+            const now = new Date().getTime();
+            const distance = eventDate - now;
+
+            if (distance < 0) {
+                clearInterval(countdownInterval);
+                document.getElementById('countdown').innerHTML = "<p class='text-lg text-verde-militar'>¡El día ha llegado!</p>";
+                return;
+            }
+
+            daysEl.textContent = String(Math.floor(distance / (1000 * 60 * 60 * 24))).padStart(2, '0');
+            hoursEl.textContent = String(Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60))).padStart(2, '0');
+            minutesEl.textContent = String(Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60))).padStart(2, '0');
+            secondsEl.textContent = String(Math.floor((distance % (1000 * 60)) / 1000)).padStart(2, '0');
+        }, 1000);
+    </script>
+</body>
+</html>
